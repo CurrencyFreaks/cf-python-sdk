@@ -8,6 +8,9 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write   # needed for PyPI trusted publishing (OIDC)
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -32,7 +35,10 @@ jobs:
       - name: Install dependencies
         run: poetry install
 
-      - name: Build and publish to PyPI
-        run: poetry publish --build --no-interaction
-        env:
-          POETRY_PYPI_TOKEN_PYPI: ${{ secrets.PYPI_TOKEN }}
+      - name: Build
+        run: poetry build
+
+      # Trusted publishing (OIDC): no PyPI token is used. PyPI checks this
+      # repository and workflow against the project's trusted publisher.
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
