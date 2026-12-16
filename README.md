@@ -60,7 +60,7 @@ Pass the API key as `apikey` on each call. The client holds no key. Keep the key
 - Dates are `datetime.date` objects, in UTC.
 - Some endpoints and parameters need a higher plan. A call your plan does not cover raises `PaymentRequiredError`.
 
-[reference.md](./reference.md) documents every method, parameter and response type.
+[reference.md](https://github.com/CurrencyFreaks/cf-python-sdk/blob/main/reference.md) documents every method, parameter and response type.
 
 ## Rates are strings
 

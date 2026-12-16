@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "currencyfreaks"
-version = "1.0.0"
+version = "1.0.1"
 description = "Official Python SDK for the CurrencyFreaks exchange rates API."
 readme = "README.md"
 authors = ["CurrencyFreaks <support@currencyfreaks.com>"]
