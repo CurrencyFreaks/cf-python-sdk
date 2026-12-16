@@ -36,7 +36,7 @@ client = CurrencyfreaksApi(
 )
 
 client.get_latest_rates(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     base="EUR",
 )
 
@@ -127,7 +127,7 @@ client = CurrencyfreaksApi(
 )
 
 client.convert_latest(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     from_="USD",
     to="PKR",
 )
@@ -228,7 +228,7 @@ client = CurrencyfreaksApi(
 )
 
 client.get_historical_rates(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     date=datetime.date.fromisoformat("2026-08-20"),
     base="EUR",
 )
@@ -329,7 +329,7 @@ client = CurrencyfreaksApi(
 )
 
 client.convert_historical(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     date=datetime.date.fromisoformat("2026-08-20"),
     from_="USD",
     to="PKR",
@@ -439,7 +439,7 @@ client = CurrencyfreaksApi(
 )
 
 client.get_time_series(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     start_date=datetime.date.fromisoformat("2026-07-01"),
     end_date=datetime.date.fromisoformat("2026-07-07"),
     base="EUR",
@@ -549,7 +549,7 @@ client = CurrencyfreaksApi(
 )
 
 client.get_ohlc_rates(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     date=datetime.date.fromisoformat("2026-11-27"),
     base="EUR",
 )
@@ -650,7 +650,7 @@ client = CurrencyfreaksApi(
 )
 
 client.get_fluctuation(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     start_date=datetime.date.fromisoformat("2026-07-01"),
     end_date=datetime.date.fromisoformat("2026-07-07"),
     base="EUR",
@@ -760,7 +760,7 @@ client = CurrencyfreaksApi(
 )
 
 client.get_average_rates(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     start_date=datetime.date.fromisoformat("2026-09-01"),
     end_date=datetime.date.fromisoformat("2026-07-07"),
     base="EUR",
@@ -877,7 +877,7 @@ client = CurrencyfreaksApi(
 )
 
 client.convert_to_ip_currency(
-    apikey="apikey",
+    apikey="YOUR_API_KEY",
     from_="USD",
     ip="182.186.18.9",
 )
